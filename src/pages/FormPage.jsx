@@ -125,11 +125,11 @@ export default function FormPage() {
         blocos: estruturaParaSalvar,
         comentariosFinais: {
           pergunta_eficiencia:
-            "Você tem sugestão para melhorar a eficiência do conselho:",
+            "Você tem sugestões para melhorar a eficiência do conselho:",
           resposta_eficiencia:
             formData["comentario_final_eficiencia"] || "",
           pergunta_estrategico:
-            "Você tem sugestão para ampliar o papel estratégico do conselho no instituto:",
+            "Você tem sugestões para ampliar o papel estratégico do conselho no instituto:",
           resposta_estrategico:
             formData["comentario_final_estrategico"] || "",
         },
@@ -256,7 +256,7 @@ export default function FormPage() {
 
             <div>
               <label className="block font-semibold">
-                Você tem sugestão para melhorar a eficiência do conselho:
+                Você tem sugestões para melhorar a eficiência do conselho:
               </label>
               <textarea
                 name="comentario_final_eficiencia"
@@ -269,7 +269,7 @@ export default function FormPage() {
 
             <div>
               <label className="block font-semibold">
-                Você tem sugestão para ampliar o papel estratégico do conselho no instituto:
+                Você tem sugestões para ampliar o papel estratégico do conselho no instituto:
               </label>
               <textarea
                 name="comentario_final_estrategico"
